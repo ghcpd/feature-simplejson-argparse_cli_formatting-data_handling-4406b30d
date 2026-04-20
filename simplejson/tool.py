@@ -82,10 +82,10 @@ def main():
         separators = json.COMPACT_SEPARATORS
     elif args.tab:
         indent = '\t'
-        separators = json.DEFAULT_SEPARATORS
+        separators = json.INDENT_SEPARATORS
     else:
         indent = ' ' * args.indent
-        separators = json.DEFAULT_SEPARATORS
+        separators = json.INDENT_SEPARATORS
 
     dump_kwargs = dict(
         sort_keys=args.sort_keys,
